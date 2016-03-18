@@ -3,6 +3,6 @@
 * [Code Coverage](https://codecov.io/github/pbremer/ice-cream-manager)
 * _Servers_
    * [Dev](http://intense-coast-8680.herokuapp.com/ )
-   * QA - Coming Soon
-   * Prod - Coming Soon
+   * _QA_ - **Coming Soon**
+   * _Prod_ - **Coming Soon**
 * [Software Development Tasks Tracker](https://overv.io/dashboard/)
