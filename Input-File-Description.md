@@ -4,6 +4,9 @@
 * [Route Upload File](#route-upload-file-on-demand)
 * [Truck Upload File](#truck-upload-file-on-demand)
 * [Load Truck Route File](#load-truck-route-file-daily)
+* [Load Ice Cream Truck](#load-ice-cream-truck-on-demand---only-if-a-truck-has-a-change-to-the-default-inventory)
+* [Load Ice Cream Truck Sales](#load-ice-cream-truck-sales-daily)
+* [Load Inventory Update](#load-inventory-update-daily)
 
 Be sure to update your artifacts with any assumptions, business rules and the order that files must be loaded.
 
