@@ -1,3 +1,10 @@
+* [Header](#header)
+* [Trailer](#trailer)
+* [City Upload File](#city-upload-file-on-demand)
+* [Route Upload File](#route-upload-file-on-demand)
+* [Truck Upload File](#truck-upload-file-on-demand)
+* [Load Truck Route File](#load-truck-route-file-daily)
+
 Be sure to update your artifacts with any assumptions, business rules and the order that files must be loaded.
 
 Generate log file(s) with output of run sequence - execution and errors.
