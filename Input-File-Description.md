@@ -9,6 +9,8 @@
 * [Load Ice Cream Truck Sales](#load-ice-cream-truck-sales-daily)
 * [Load Inventory Update](#load-inventory-update-daily)
 
+[[Back to Wiki Home|home]]
+
 ---
 
 Be sure to update your artifacts with any assumptions, business rules and the order that files must be loaded.
