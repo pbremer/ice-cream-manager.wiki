@@ -9,6 +9,8 @@
 * [Load Ice Cream Truck Sales](#load-ice-cream-truck-sales-daily)
 * [Load Inventory Update](#load-inventory-update-daily)
 
+---
+
 Be sure to update your artifacts with any assumptions, business rules and the order that files must be loaded.
 
 Generate log file(s) with output of run sequence - execution and errors.
@@ -17,9 +19,11 @@ Header and Trailer records on ALL files
 
 ## Header
     HD<space>SEQ#(4 digits - zero fill)<6 spaces>YYYY-MM-DD<remainder of line to file record size is spaces> 
+[Back to top](#index)
 
 ## Trailer
     T<space>#ROWS(4 digits - zero fill)
+[Back to top](#index)
 
 Log errors as they occur, process entire file. Errors corrected with submission of next version of the file.
 
@@ -47,7 +51,7 @@ T trailer record, report error if number of data records is incorrect
     Dearborn 3          Dearborn            MI
     T 0003   
 
-
+[Back to top](#index)
 ## ROUTE UPLOAD FILE (on demand) 
 
 MUST run if CITY UPLOAD run, otherwise can run independently. Hostpory version of the repository. 
@@ -72,7 +76,7 @@ T trailer record, report error if number of data records is incorect
     C0003Royal Oak
     D0005
     T 0003  
-
+[Back to top](#index)
 ## TRUCK UPLOAD FILE (on demand) 
 
      HD SEQ#      YYYY-MM-DD 
@@ -89,7 +93,7 @@ T trailer record, report error if number of data records is incorrect
     0110
     T 0003
 
-
+[Back to top](#index)
 ## LOAD TRUCK ROUTE FILE (daily) 
 
 Does not have to be a truck assigned to every route.
@@ -109,7 +113,7 @@ T trailer record, report error if number of data records is incorrect
     01180005
     T 0003
 
-
+[Back to top](#index)
 ## LOAD ICE CREAM TRUCK (on demand - only if a truck has a change to the default inventory)
 
 NOTE: 
@@ -146,7 +150,7 @@ T trailer record, report error if number of data records is incorrect (count doe
     01180005
     IR 0001
     T 0004
-
+[Back to top](#index)
 ## LOAD ICE CREAM TRUCK SALES (daily)
 
     HD SEQ#      YYYY-MM-DD 
@@ -180,7 +184,7 @@ error if final quantity higher than starting quantity
 error if negative final quantity 
 error if inventory items do not match starting inventory items (load at start of day 5 items but sales file has 4 or 7 item sold)  
 
-
+[Back to top](#index)
 ## LOAD INVENTORY UPDATE (daily)
 
 Replace current warehouse inventory with quantity from file (no quantity checks with other files)
@@ -203,3 +207,4 @@ T trailer record, report error if number of data records is incorrect
 if item exists
  update price if Price is not zero
  update description if Description is not spaces
+[Back to top](#index)
