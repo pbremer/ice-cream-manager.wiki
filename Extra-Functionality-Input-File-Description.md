@@ -6,6 +6,8 @@
 
 [[Back to Wiki Home|home]]
 
+I made these using the assumption that we are not going to be able to add to the given files and used them as a template for this formatting. As well the idea that it is easier to manage more "less complex files" than less "more complex files"
+
 ---
 
 ## DRIVER UPLOAD FILE (on demand) 
