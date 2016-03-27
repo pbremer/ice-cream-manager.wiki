@@ -1,7 +1,8 @@
 ### Index
 * [Driver Upload File](#driver-upload-file-on-demand)
 * [Load Route Price File](#load-route-price-file-on-demand)
-* [Load Product Loss](#load-product-loss-file-daily)
+* [Load Product Loss File](#load-product-loss-file-daily)
+* [Load Driver Truck File](#load-driver-truck-file-daily)
 
 [[Back to Wiki Home|home]]
 
@@ -67,3 +68,20 @@ TR trailer record, report error if number of data records is incorrect
     01180007
     SR 0002
     T  0002
+[Back to top](#index)
+##LOAD DRIVER TRUCK FILE (daily) 
+
+    HD SEQ#      YYYY-MM-DD 
+    |Truck Number||Driver Number|
+    T #ROWS
+
+HD header record, seq number must be next up value or reject file
+truck number = 4 digit number (zero fill) - error if truck doesn't exist
+driver number = 4 digit number (zero fill) - error if driver doesn't exist
+TR trailer record, report error if number of data records is incorrect  
+
+    HD 0001     2016-03-24
+    00020023
+    00030020
+    T  0002
+[Back to top](#index)
