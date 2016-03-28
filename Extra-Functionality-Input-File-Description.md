@@ -29,7 +29,7 @@ TR trailer record, report error if number of data records is incorrect
     HD 0053     2016-03-18
     A0023T Amarson0815
     A0345C Johnson1507
-    D0018D Smith1367
+    D0018
     T  0003  
 [Back to top](#index)
 ##LOAD ROUTE PRICE FILE (on demand) 
