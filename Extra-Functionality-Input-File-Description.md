@@ -15,7 +15,7 @@ I made these using the assumption that we are not going to be able to add to the
  Update current driver file with entries with corresponding action code. History versions of repository.
 
     HD SEQ#      YYYY-MM-DD 
-    |Action Code||Driver Number||----Driver Name-----|
+    |Action Code||Driver Number||----Driver Name-----||Hourly wage|
     T #ROWS
 
 HD header record, seq number must be next up value or reject file
@@ -23,12 +23,13 @@ HD header record, seq number must be next up value or reject file
 action code = A = add , D = delete ( error if delete non existent or add already existing) 
 driver number = 4 digit number with 0 fill, must be unique 
 driver name = 20 characters, First initial and full last name with white space between, last names longer than 18 characters are cut at 18th character 
+Hourly wage = 4 digit number - first two will be dollars, second two will be cents, zero filled
 TR trailer record, report error if number of data records is incorrect  
 
     HD 0053     2016-03-18
-    A0023T Amarson
-    A0345C Johnson
-    D0018D Smith
+    A0023T Amarson0815
+    A0345C Johnson1507
+    D0018D Smith1367
     T  0003  
 [Back to top](#index)
 ##LOAD ROUTE PRICE FILE (on demand) 
