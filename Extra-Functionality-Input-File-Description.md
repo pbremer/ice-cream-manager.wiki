@@ -22,7 +22,7 @@ HD header record, seq number must be next up value or reject file
 
 action code = A = add , D = delete ( error if delete non existent or add already existing) 
 driver number = 4 digit number with 0 fill, must be unique 
-driver name = 20 characters, First initial and full last name with white space between, last names longer than 18 characters are cut at 18th character 
+driver name = 20 characters, First initial and full last name with white space between, last names longer than 18 characters are cut at 18th character. 
 Hourly wage = 4 digit number - first two will be dollars, second two will be cents, zero filled
 TR trailer record, report error if number of data records is incorrect  
 
