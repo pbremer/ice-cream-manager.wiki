@@ -15,16 +15,15 @@ I made these using the assumption that we are not going to be able to add to the
  Update current driver file with entries with corresponding action code. History versions of repository.
 
     HD SEQ#      YYYY-MM-DD 
-    |Action Code||Driver Number||----Driver Name-----||Hourly wage|
+    |Action Code||Driver Number||Hourly wage|
     T #ROWS
 
 HD header record, seq number must be next up value or reject file
 
-action code = A = add , D = delete ( error if delete non existent or add already existing) 
-driver number = 4 digit number with 0 fill, must be unique 
-driver name = 20 characters, First initial and full last name with white space between, last names longer than 18 characters are cut at 18th character. 
-Hourly wage = 4 digit number - first two will be dollars, second two will be cents, zero filled
-TR trailer record, report error if number of data records is incorrect  
+* action code = A = add , D = delete ( error if delete non existent or add already existing) 
+* driver number = 4 digit number with 0 fill, must be unique 
+* Hourly wage = 4 digit number - first two will be dollars, second two will be cents, zero filled
+* TR trailer record, report error if number of data records is incorrect  
 
     HD 0053     2016-03-18
     A0023T Amarson0815
@@ -38,35 +37,38 @@ TR trailer record, report error if number of data records is incorrect
     |Route Number||Item Number||New Price|
     T #ROWS
 
-HD header record, seq number must be next up value or reject file 
-route number = 4 digit number (zero fill) 
-item number = 4 digit number (zero fill) 
-New Price = 4 digits (no decimal, 2 digits before and after decimal point) 
-TR trailer record, report error if number of data records is incorrect   
+* HD header record, seq number must be next up value or reject file 
+* route number = 4 digit number (zero fill) 
+* item number = 4 digit number (zero fill) 
+* New Price = 4 digits (no decimal, 2 digits before and after decimal point) 
+* TR trailer record, report error if number of data records is incorrect   
 
     HD 0001     2016-03-24
     002301180299
     000300200399
     T  0002
 [Back to top](#index)
-##LOAD PRODUCT LOSS FILE (daily)
+##COSTS FILE (daily)
 
     HD SEQ#      YYYY-MM-DD 
-    TR|Truck Number|
-    |Item Number||Loss Quantity|
+    TR|Truck Number||Total Gas Cost||Hours worked|
+    |item #||quanity lost|
+    ...
     SR #ROWS FOR TRUCK
     T #ROWS IN FILE
 
-HD header record, seq number must be next up value or reject file 
-TR truck header record (error if truck not assigned to a route) 
-Truck number = 4 digit number (zero fill) 
-item number  = 4 digit number (zero fill) - error if not in truck inventory for corresponding day 
-Loss quantity = 4 digit number(zero fill)- error if negative number, if number is greater than default inventory 
+* HD header record, seq number must be next up value or reject file 
+* TR truck header record (error if truck not assigned to a route) 
+* Truck number = 4 digit number (zero fill) 
+* Total Gas cost = 4 digits (no decimal, 2 digits before and after decimal point) 
+* Hours worked = 4 digit number (zero fill) - 0 <= x <= 24
+* item number  = 4 digit number (zero fill) - error if not in truck inventory for corresponding day 
+* quantity lost = 4 digit number(zero fill)- error if negative number, if number is greater than default inventory 
 SR number of sale rows for that truck, report error if number of data records is incorrect 
 TR trailer record, report error if number of data records is incorrect 
 
     HD 0001     2016-03-24
-    TR 0031
+    TR 003172000008
     00200012
     01180007
     SR 0002
@@ -78,10 +80,10 @@ TR trailer record, report error if number of data records is incorrect
     |Truck Number||Driver Number|
     T #ROWS
 
-HD header record, seq number must be next up value or reject file
-truck number = 4 digit number (zero fill) - error if truck doesn't exist
-driver number = 4 digit number (zero fill) - error if driver doesn't exist
-TR trailer record, report error if number of data records is incorrect  
+* HD header record, seq number must be next up value or reject file
+* truck number = 4 digit number (zero fill) - error if truck doesn't exist
+* driver number = 4 digit number (zero fill) - error if driver doesn't exist
+* TR trailer record, report error if number of data records is incorrect  
 
     HD 0001     2016-03-24
     00020023
