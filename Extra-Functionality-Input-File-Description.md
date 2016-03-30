@@ -25,6 +25,7 @@ HD header record, seq number must be next up value or reject file
 * Hourly wage = 4 digit number - first two will be dollars, second two will be cents, zero filled
 * TR trailer record, report error if number of data records is incorrect  
 
+Code
 
     HD 0053     2016-03-18
     A002308150815
@@ -45,6 +46,8 @@ HD header record, seq number must be next up value or reject file
 * item number = 4 digit number (zero fill) 
 * New Price = 4 digits (no decimal, 2 digits before and after decimal point) 
 * TR trailer record, report error if number of data records is incorrect   
+
+Code
 
       HD 0001     2016-03-24
       002301180299
@@ -70,6 +73,8 @@ HD header record, seq number must be next up value or reject file
 * SR number of sale rows for that truck, report error if number of data records is incorrect 
 * TR trailer record, report error if number of data records is incorrect 
 
+Code
+
       HD 0001     2016-03-24
       TR 003172000008
       00200012
@@ -88,6 +93,8 @@ HD header record, seq number must be next up value or reject file
 * truck number = 4 digit number (zero fill) - error if truck doesn't exist
 * driver number = 4 digit number (zero fill) - error if driver doesn't exist
 * TR trailer record, report error if number of data records is incorrect  
+
+Code
 
       HD 0001     2016-03-24
       00020023
