@@ -35,6 +35,7 @@ on demand file MUST run before the daily file sequence can occur
 
 ## CITY UPLOAD FILE (on demand)
 
+Set SEQ# to 0102 prior to final turn in
 File name is cityUpload.txt
 
 Empty current City file and replace with entries in this file. Delete all entries in the Route repository. History versions of repository. 
@@ -60,6 +61,7 @@ Code
 [Back to top](#index)
 ## ROUTE UPLOAD FILE (on demand) 
 
+Set SEQ# to 0052 prior to final turn in
 File name is routeUpload.txt
 
 MUST run if CITY UPLOAD run, otherwise can run independently. Hostpory version of the repository. 
@@ -89,6 +91,7 @@ Code
 [Back to top](#index)
 ## TRUCK UPLOAD FILE (on demand) 
 
+Set SEQ# to 0001 prior to final turn in
 File name is truckUpload.txt
 
      HD SEQ#      YYYY-MM-DD 
@@ -110,6 +113,7 @@ Code
 [Back to top](#index)
 ## LOAD TRUCK ROUTE FILE (daily) 
 
+Set SEQ# to 9999 prior to final turn in
 File name is truckRouteUpload.txt
 
 Does not have to be a truck assigned to every route.
@@ -134,6 +138,7 @@ Code
 [Back to top](#index)
 ## LOAD ICE CREAM TRUCK (on demand - only if a truck has a change to the default inventory)
 
+Set SEQ# to 9999 prior to final turn in
 File name is loadTruck.txt
 
 NOTE: 
@@ -176,6 +181,7 @@ Code
 [Back to top](#index)
 ## LOAD ICE CREAM TRUCK SALES (daily)
 
+Set SEQ# to 9998 prior to final turn in
 File name is dailySales.txt
 
     HD SEQ#      YYYY-MM-DD 
