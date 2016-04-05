@@ -72,6 +72,7 @@ Code
 * SR number of sale rows for that truck, report error if number of data records is incorrect 
 * TR trailer record, report error if number of data records is incorrect 
 * All trucks sent out for the day must exist in this file
+
 Code
 
       HD 0001     2016-03-24
