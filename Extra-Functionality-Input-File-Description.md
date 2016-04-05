@@ -7,7 +7,7 @@
 [[Back to Wiki Home|home]]
 
 I made these using the assumption that we are not going to be able to add to the given files and used them as a template for this formatting. As well the idea that it is easier to manage more "less complex files" than less "more complex files"
-
+* {space} = one whitespace character
 ---
 
 ## DRIVER UPLOAD FILE (on demand) 
@@ -15,12 +15,11 @@ I made these using the assumption that we are not going to be able to add to the
  Update current driver file with entries with corresponding action code. History versions of repository.
 
     HD SEQ#      YYYY-MM-DD 
-    |Action Code||Driver Number||Hourly wage|
+    |Action Code|{space}|Driver Number|{space}|Hourly wage|
     T #ROWS
 
 HD header record, seq number must be next up value or reject file
 
-* action code = A = add , D = delete ( error if delete non existent or add already existing) 
 * driver number = 4 digit number with 0 fill, must be unique 
 * Hourly wage = 4 digit number - first two will be dollars, second two will be cents, zero filled
 * TR trailer record, report error if number of data records is incorrect  
@@ -28,17 +27,16 @@ HD header record, seq number must be next up value or reject file
 Code
 
     HD 0053     2016-03-18
-    A002308150815
-    A034515070815
-    D0018
-    T  0003  
+    0023 0815 0815
+    0345 1507 0815
+    T  0002  
 
 
 [Back to top](#index)
 ##LOAD ROUTE PRICE FILE (on demand) 
 
     HD SEQ#      YYYY-MM-DD 
-    |Route Number||Item Number||New Price|
+    |Route Number|{space}|Item Number|{space}|New Price|
     T #ROWS
 
 * HD header record, seq number must be next up value or reject file 
@@ -50,16 +48,16 @@ Code
 Code
 
       HD 0001     2016-03-24
-      002301180299
-      000300200399
+      0023 0118 0299
+      0003 0020 0399
       T  0002
 
 [Back to top](#index)
 ##COSTS FILE (daily)
 
     HD SEQ#      YYYY-MM-DD 
-    TR|Truck Number||Total Gas Cost||Hours worked|
-    |item #||quanity lost|
+    TR|Truck Number|{space}|Total Gas Cost|{space}|Hours worked|
+    |item #|{space}|quanity lost|
     SR #ROWS FOR TRUCK
     T #ROWS IN FILE
 
@@ -67,18 +65,18 @@ Code
 * TR truck header record (error if truck not assigned to a route) 
 * Truck number = 4 digit number (zero fill) 
 * Total Gas cost = 4 digits (no decimal, 2 digits before and after decimal point) 
-* Hours worked = 4 digit number (zero fill) - 0 <= x <= 24
+* Hours worked = 4 digit number (zero fill) - 0 <= x <= 2400 representing the first two digits as the whole hour and the next two are the fraction of the hour
 * item number  = 4 digit number (zero fill) - error if not in truck inventory for corresponding day 
 * quantity lost = 4 digit number(zero fill)- error if negative number, if number is greater than default inventory 
 * SR number of sale rows for that truck, report error if number of data records is incorrect 
 * TR trailer record, report error if number of data records is incorrect 
-
+* All trucks sent out for the day must exist in this file
 Code
 
       HD 0001     2016-03-24
-      TR 003172000008
-      00200012
-      01180007
+      TR 0031 7200 0858
+      0020 0012
+      0118 0007
       SR 0002
       T  0002
 
@@ -86,7 +84,7 @@ Code
 ##LOAD DRIVER TRUCK FILE (daily) 
 
     HD SEQ#      YYYY-MM-DD 
-    |Truck Number||Driver Number|
+    |Truck Number|{space}|Driver Number|
     T #ROWS
 
 * HD header record, seq number must be next up value or reject file
@@ -97,8 +95,8 @@ Code
 Code
 
       HD 0001     2016-03-24
-      00020023
-      00030020
+      0002 0023
+      0003 0020
       T  0002
 
 [Back to top](#index)
