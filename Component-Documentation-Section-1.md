@@ -15,6 +15,17 @@
 ###Algorithm: 
 Involves: User, Application Server, Database Server, GUI
 ![1.1 Diagrams](http://i.imgur.com/dwWBIdH.png)
+
+1.1.3:
+
+1.1.5: Database updates flags for each file type based on uploaded file.
+* ready:start point for program to re-start the file upload sequence due to server downtime or restarted application
+* waiting:file is in sequence and is uploaded, waiting for batch job for persistence
+* processed:file has been read and persisted, allows for edit files of this type to be uploaded
+* invalid:file not allowed for upload for current sequence
+
+1.1.6: Entire file is deleted and removed from program
+###Test Plan:
 [Back to top](#index)
 
 ***
@@ -23,15 +34,46 @@ Involves: User, Application Server, Database Server, GUI
 ###Algorithm: 
 Involves: Application Server, Database Server, Local Hard Drive
 ![1.2 Diagrams](http://i.imgur.com/BJWFth9.png)
+
+###Test Plan
+
+###ScreenShots
 [Back to top](#index)
 
 ***
 
 ##Component 1.3 Validation of Mapper Objects
+###Algorithm: 
+Involves: Application Server
+<<image>>
+
+1.2.2: 
+
+1.2.3:
+
+1.2.5:
+
+1.2.6:
+###Test Plan
+
+###ScreenShots
 
 [Back to top](#index)
 
 ##Component 1.4 Transfer to Entity Objects and Storage
+###Algorithm: 
+Involves: Application Server, Database Server
+
+<<image>>
+
+1.3.2:
+
+1.3.3:
+
+
+###Test Plan
+
+###ScreenShots
 
 [Back to top](#index)
 
