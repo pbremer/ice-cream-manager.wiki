@@ -26,6 +26,9 @@ Involves: User, Application Server, Database Server, GUI
 
 1.1.6: Entire file is deleted and removed from program
 ###Test Plan:
+
+###Screenshots:
+
 [Back to top](#index)
 
 ***
@@ -33,7 +36,15 @@ Involves: User, Application Server, Database Server, GUI
 ##Component 1.2 Data Saving and initial transfer
 ###Algorithm: 
 Involves: Application Server, Database Server, Local Hard Drive
-![1.2 Diagrams](http://i.imgur.com/BJWFth9.png)
+![](http://i.imgur.com/D42V2og.png)
+
+1.2.2: 
+
+1.2.3:
+
+1.2.5:
+
+1.2.6:
 
 ###Test Plan
 
@@ -45,15 +56,12 @@ Involves: Application Server, Database Server, Local Hard Drive
 ##Component 1.3 Validation of Mapper Objects
 ###Algorithm: 
 Involves: Application Server
-<<image>>
+![](http://i.imgur.com/YPIm6M3.png)
 
-1.2.2: 
+1.3.2:
 
-1.2.3:
+1.3.3:
 
-1.2.5:
-
-1.2.6:
 ###Test Plan
 
 ###ScreenShots
@@ -63,13 +71,14 @@ Involves: Application Server
 ##Component 1.4 Transfer to Entity Objects and Storage
 ###Algorithm: 
 Involves: Application Server, Database Server
+![](http://i.imgur.com/1tCuxXc.png)
 
-<<image>>
 
-1.3.2:
+1.4.1:
 
-1.3.3:
+1.4.2:
 
+1.4.4:
 
 ###Test Plan
 
