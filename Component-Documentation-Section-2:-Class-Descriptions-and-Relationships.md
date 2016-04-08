@@ -13,7 +13,17 @@
 
 ***
 
-#Section 2: Entity Classes
+#Section A: Entity Classes
+
+##Types of Entity Classes:
+ ***On-Demand Entity Classes**
+    *
+
+ ***Instance Entity Classes**
+    *
+
+ ***Support Entity Classes**
+    *
 
 ##Component 2.1 ActivatableEntitySupport
 Data Stored/Description: Stores Boolean value on whether it is active in its child class
@@ -226,93 +236,124 @@ Interacts with: TruckInstance,IceCreamInstance
 
 Extends from: InstanceEntitySupport
 
-Corresponding ***:
+Extends to: InventoryLoss, BeginDayInventory,EndDayInventory
+
+Corresponding _____:
 * Database Table: None
-* Flat file class:
-* Repository interface:
+* Flat file class: None
+* Repository interface: None
 
 [Back to top](#index)
 
 ##Component 2.13 InventoryLoss
 Data Stored/Description:
+ * Adds a storage for a Id number in lost inventory
 
-Interacts with:
+Interacts with: None
 
-Extends from:
+Extends from: Inventory
 
-Corresponding ***:
-* Database Table:
-* Flat file class:
-* Repository interface:
+Corresponding _____:
+* Database Table: INVENTORY_LOSS
+* Flat file class: None
+* Repository interface: InventoryLossRepository
 
 [Back to top](#index)
 
 ##Component 2.14 Route
 Data Stored/Description:
+ * Stores the ID for the route
+ * A list of route instances 
 
-Interacts with:
+Interacts with: Truck,RouteInstance
 
-Extends from:
+Extends from: ActivatableEntitySupport
 
-Corresponding ***:
-* Database Table:
-* Flat file class:
-* Repository interface:
+Extends to: None
+
+Corresponding _____:
+* Database Table: ROUTE
+* Flat file class: RouteFlatFileContainer
+* Repository interface: RouteRepsoitory
 
 [Back to top](#index)
 
 ##Component 2.15 RouteInstance
 Data Stored/Description:
+ * Stores an ID numeral for each Instance of RouteInstance
+ * Stores a Route object (corresponds to the RouteInstance list in the Route class)
+ * Stores a list of Zones
+ * Stores a corresponding TruckInstance for that sales day
 
-Interacts with:
+Interacts with: Route, TruckInstance, Zone
 
-Extends from:
+Extends from: InstanceEntitySupport
 
-Corresponding ***:
-* Database Table:
-* Flat file class:
-* Repository interface:
+Extends to: None
+
+Corresponding _____:
+* Database Table: ROUTE_INSTANCE
+* Flat file class: None
+* Repository interface: RouteInstanceRepository
 
 [Back to top](#index)
 
 ##Component 2.16 Truck
 Data Stored/Description:
+ * Stores numeral truck number from Truck input file
+ * Stores a list of TruckInstances
 
-Interacts with:
+Interacts with: TruckInstance
 
-Extends from:
+Extends from: ActivatableEntitySupport
 
-Corresponding ***:
-* Database Table:
-* Flat file class:
-* Repository interface:
+Extends to: None
+
+Corresponding _____:
+* Database Table: TRUCK
+* Flat file class: TruckFlatFileContainer
+* Repository interface: TruckRepository
 
 [Back to top](#index)
 
 ##Component 2.17 Truck Instance
 Data Stored/Description:
+ * Stores numerical ID for specific instance of TruckInstance
+ * Stores a Truck Object (corresponding to list of TruckInstance in the Truck class)
+ * Stores a list of BeginDayInventory objects (corresponds to  the beginning of specific sales day)
+ * Stores a list of EndDayInventory objects (corresponds to the end of specific sales day)
+ * Stores a list of InventoryLoss objects (corresponds to specific sales day)
+ * Stores a RouteInstance object (corresponds to specific sales day)
+ * Stores a DriverInstance object (corresponds to specific sales day)
 
-Interacts with:
+Interacts with: RouteInstance,TruckInstance,BeginDayTnventory,InventoryLoss,DriverInstance
 
-Extends from:
+Extends from: InstanceEntitySupport
 
-Corresponding ***:
-* Database Table:
-* Flat file class:
-* Repository interface:
+Extends to: None
+
+Corresponding _____:
+* Database Table: TRUCK_INSTANCE
+* Flat file class: None
+* Repository interface: TruckInstanceRepository
 
 [Back to top](#index)
 
 ##Component 2.18 Zone
-Data Stored/Description:
+Data Stored/Description: 
+ * Stores the name of the zone (retrieved from Zone input file)
+ * Stores a City Object (City that this one is a part of)
+ * Stores a list of RouteInstance 
 
-Interacts with:
+Interacts with: City, RouteInstance
 
-Extends from:
+Extends from: ActivatableEntitySupport
 
-Corresponding ***:
-* Database Table:
-* Flat file class:
-* Repository interface:
+Extends to: None
+
+Corresponding _____:
+* Database Table: ZONE
+* Flat file class: None
+* Repository interface: ZoneRepository
 
 [Back to top](#index)
