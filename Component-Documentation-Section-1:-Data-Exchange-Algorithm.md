@@ -95,11 +95,12 @@ Involves: Application Server, Database Server
 
 ###Input File Groups
 
- * On Demand Files: These files Do not need to be uploaded for every sales, they function involves updating the lists of possible truck's, driver's, ice creams etc. While the majority of this type can be uploaded in any order, a select few cannot, thus care must be taken when uploading these files the same as uploading the next group: daily files.
-    *Includes: City Upload file, Route Upload file, Truck Upload file, Load Ice Cream Truck file, Driver Upload file, Route-Price File
+ * *On Demand Files*: These files Do not need to be uploaded for every sales day, their function involves updating the lists of possible truck's, driver's, ice creams etc with which to match together for a sales day. While the majority of this type can be uploaded in any order, a select few cannot, thus care must be taken when uploading these files the same as uploading the next group: daily files.
+    * Includes: City Upload file, Route Upload file, Truck Upload file, Load Ice Cream Truck file, Driver Upload file, Route-Price File
 
- * Daily Files: These files are required to be uploaded at the correct times for EVERY sales day. If one is not accounted for on any day, the application will not be able to complete its functionality for that day. These file's responsibiltiy is to take the information supplied by the on-demand files and create the matching of trucks, drivers, routes, etc. for that specific sales day.
-    * Includes: Driver-Truck file, Costs file, Truck-Route file, Ice cream Truck sales file, Inventory Update file
+
+ * *Daily Files*: These files are required to be uploaded at the correct times for EVERY sales day. If one is not accounted for on any day, the application will not be able to complete its functionality for that day. These file's responsibility is to take the information supplied by the on-demand files and create the matching of trucks, drivers, routes, etc. for that specific sales day.
+   * Includes: Driver-Truck file, Costs file, Truck-Route file, Ice cream Truck sales file, Inventory Update file
 
 ###On Demand Files Upload Flow Chart
 
