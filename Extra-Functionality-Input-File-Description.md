@@ -43,8 +43,10 @@ Code
     T #ROWS
 
 * HD header record, seq number must be next up value or reject file 
+* R = route row (1 char)
 * route number = 4 digit number (zero fill) 
 * item number = 4 digit number (zero fill) 
+* C = number of items (1 char)
 * New Price = 4 digits (no decimal, 2 digits before and after decimal point) 
 * TR trailer record, report error if number of data records is incorrect   
 
