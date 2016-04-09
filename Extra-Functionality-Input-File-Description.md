@@ -37,7 +37,9 @@ Code
 ##LOAD ROUTE PRICE FILE (on demand) 
 
     HD SEQ#      YYYY-MM-DD 
-    |Route Number|{space}|Item Number|{space}|New Price|
+    R{space}|Route Number|
+    |Item Number|{space}|New Price|
+    C #Items
     T #ROWS
 
 * HD header record, seq number must be next up value or reject file 
@@ -49,8 +51,13 @@ Code
 Code
 
       HD 0001     2016-03-24
-      0023 0118 0299
-      0003 0020 0399
+      R 0023
+      0118 0299
+      0020 0399
+      C 2
+      R 0003
+      0020 0395
+      C 1
       T  0002
 
 [Back to top](#index)
