@@ -48,6 +48,7 @@ Code
 * item number = 4 digit number (zero fill)  
 * Price Adjustment = 4 digits (no decimal, 2 digits before and after decimal point) or a - with 3 digit number (zero fill)
 * C = number of items (1 char)
+* #Items (4 chars)
 * TR trailer record, report error if number of data records is incorrect   
 
 Code
