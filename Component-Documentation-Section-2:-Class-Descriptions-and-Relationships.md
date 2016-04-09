@@ -16,14 +16,16 @@
 #Section A: Entity Classes
 
 ##Types of Entity Classes:
- ***On-Demand Entity Classes**
-    *
+ * **On-Demand Entity Classes** : classes of this type are used as storage for the entities involved in the sales day (like a Truck, Driver or Route). They serve be where the Instance version of them is taken from. To illustrate, a Driver object is unique and only one is needed for each actual driver the company has at that time. It is not used to record the daily functioning of that driver, only the static information from the related input file. These types of classes are updated from the On-demand files.
+    * Includes: City,Driver,IceCream,Route,Truck,Zone
 
- ***Instance Entity Classes**
-    *
 
- ***Support Entity Classes**
-    *
+ * **Instance Entity Classes** : classes of this type are used to record the daily information accumulated for each ON-demand entity class every sales day as well as the actual date it occurred on. Every ON-demand class has a corresponding instance class associated with it. Daily files like Truck-Driver and Truck-Route match together instances of this class type, not the On-demand class type.
+
+    * Includes: BeginDayInventory,DriverInstance,EndDayInventory,IceCreamInstance,Inventory,InventoryLoss,RouteInstance,Truck Instance 
+
+ * **Support Entity Classes** : classes of this type are parent classes to the other types of entity classes, they house stores for dates for the day an instance entity type is storing information for and when data in ON-demand types are being updated and created.
+    * Includes: ActivatableEntitySupport,EntitySupport,InputFileMetaData,InstanceEntitySupport
 
 ##Component 2.1 ActivatableEntitySupport
 Data Stored/Description: Stores Boolean value on whether it is active in its child class
