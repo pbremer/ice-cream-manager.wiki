@@ -16,7 +16,7 @@ I made these using the assumption that we are not going to be able to add to the
  Update current driver file with entries with corresponding action code. History versions of repository.
 
     HD SEQ#      YYYY-MM-DD 
-    |Action Code|{space}|Driver Number|{space}|Hourly wage|
+    |Driver Number|{space}|Hourly wage|
     T #ROWS
 
 HD header record, seq number must be next up value or reject file
@@ -28,8 +28,8 @@ HD header record, seq number must be next up value or reject file
 Code
 
     HD 0053     2016-03-18
-    0023 0815 0815
-    0345 1507 0815
+    0023 0815
+    0345 1507
     T  0002  
 
 
