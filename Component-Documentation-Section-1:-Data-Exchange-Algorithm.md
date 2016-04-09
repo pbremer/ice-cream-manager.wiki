@@ -16,7 +16,7 @@
 Involves: User, Application Server, Database Server, GUI
 ![1.1 Diagrams](http://i.imgur.com/dwWBIdH.png)
 
-1.1.3:
+1.1.3: Very brief check done by Application Server, checks file name, not file interior/header/trailer
 
 1.1.5: Database updates flags for each file type based on uploaded file.
 * ready:start point for program to re-start the file upload sequence due to server downtime or restarted application
@@ -38,14 +38,6 @@ Involves: User, Application Server, Database Server, GUI
 Involves: Application Server, Database Server, Local Hard Drive
 ![](http://i.imgur.com/D42V2og.png)
 
-1.2.2: 
-
-1.2.3:
-
-1.2.5:
-
-1.2.6:
-
 ###Test Plan
 
 ###ScreenShots
@@ -58,10 +50,6 @@ Involves: Application Server, Database Server, Local Hard Drive
 Involves: Application Server
 ![](http://i.imgur.com/YPIm6M3.png)
 
-1.3.2:
-
-1.3.3:
-
 ###Test Plan
 
 ###ScreenShots
@@ -73,19 +61,13 @@ Involves: Application Server
 Involves: Application Server, Database Server
 ![](http://i.imgur.com/1tCuxXc.png)
 
-
-1.4.1:
-
-1.4.2:
-
-1.4.4:
+1.4.4: See 1.1.5 for Flag types description
 
 ###Test Plan
 
 ###ScreenShots
 
 [Back to top](#index)
-
 
 ***
 
