@@ -100,9 +100,11 @@ Involves: Application Server, Database Server
 
 
  * *Daily Files*: These files are required to be uploaded at the correct times for EVERY sales day. If one is not accounted for on any day, the application will not be able to complete its functionality for that day. These file's responsibility is to take the information supplied by the on-demand files and create the matching of trucks, drivers, routes, etc. for that specific sales day.
-   * Includes: Driver-Truck file, Costs file, Truck-Route file, Ice cream Truck sales file, Inventory Update file
+   * It should also be noted that Daily files are split further into two groupings: End day files, and Begin day files. As the names imply, end day files are only uploaded at the end of a sales day after trucks have returned from selling; begin day files are only uploaded just before the start of a sales day **the sales day cannot start without begin day files being uploaded(besides Inventory Update)**
+   * Includes: Driver-Truck file(begin), Costs file(end), Truck-Route file(begin), Ice cream Truck sales file(end), Inventory Update file(begin/end)
 
 ###On Demand Files Upload Flow Chart
 ![](http://i.imgur.com/lHCv5pk.png)
 
 ###Daily Files Upload Flow Chart
+![](http://i.imgur.com/49KijPX.png)
