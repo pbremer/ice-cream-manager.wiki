@@ -110,3 +110,7 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
  * **During Sales day** : The trucks are out on their respective routes
  * **End Sales Day**: The trucks are returning with data and sales from the day
 
+****Please note that further descriptions and relationships from the classes and Tables of this application can be found in Section 2 of this wiki****
+
+###Typical Actual day/Sales day
+![](http://i.imgur.com/u4K8mXG.png)
