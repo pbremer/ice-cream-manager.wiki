@@ -120,19 +120,19 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
 ####1.6.2.1 Not Sales Day
 ![](http://i.imgur.com/Q1KMSMi.png)
 
-1. 
+1. Possible Cites are stored as On-demand Entities, Used to as storage for the building blocks of a route: a Zone
 
-2. 
+2. Route-Price modifier is data from the Route-Price file which alters the default pricing of ice creams based on the route they will be sold on
 
-3. 
+3. Possible zones are stored On-demand Entities which are stored as a list in a City Entity. Used as the building blocks of a route.
 
-4. 
+4. The default inventories of each truck. Defined by the Load Ice Cream Truck Inventory file, they define how much of what types of ice creams are going to be loaded on each truck for each day
 
-5. 
+5. The list of possible drivers to be matched with a Route and a Truck. Defined and updated from the Drivers file. In this form stored as a On-demand Entity.
 
-6. 
+6. The list of possible Routes to be matched with a Driver and a Truck. Defined from the Route file which uses possible zones to create the route. In this form stored as a On-demand Entity.
 
-7. 
+7. The list of possible Trucks to be matched with a Route and a Driver. Defined and updated from the Truck file. In this form stored as a On-demand Entity.
 
 ####1.6.2.2 Beginning Sales Day
 ![](http://i.imgur.com/YzzcrCf.png)
