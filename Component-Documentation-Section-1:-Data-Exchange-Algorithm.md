@@ -113,4 +113,4 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
 ****Please note that further descriptions and relationships from the classes and Tables of this application can be found in Section 2 of this wiki****
 
 ###Typical Actual day/Sales day
-![](http://i.imgur.com/u4K8mXG.png)
+![](http://i.imgur.com/w4ZGjaE.png)
