@@ -96,6 +96,11 @@ Involves: Application Server, Database Server
 ###Daily Files Upload Flow Chart
 ![](http://i.imgur.com/qrb2NWT.png)
 
+[Back to top](#index)
+
+***
+
+
 ##Component 1.6 Actual day and Sales day Information Flow and Relationships
 
 ### 1.6.1 Sales Day Description:
@@ -114,6 +119,8 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
 
 ###1.6.2 Typical Actual day/Sales day
 ![](http://i.imgur.com/w4ZGjaE.png)
+
+[Back to top](#index)
 
 ***
 
@@ -138,6 +145,11 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
 
 ####ScreenShots
 
+[Back to top](#index)
+
+***
+
+
 ####1.6.2.2 Beginning Sales Day
 ![](http://i.imgur.com/YzzcrCf.png)
 
@@ -150,6 +162,9 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
 
 ####ScreenShots
 
+[Back to top](#index)
+
+***
 
 ####1.6.2.3 End Sales Day
 ![](http://i.imgur.com/mqBOWPv.png)
@@ -164,3 +179,6 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
 
 ####ScreenShots
 
+[Back to top](#index)
+
+***
