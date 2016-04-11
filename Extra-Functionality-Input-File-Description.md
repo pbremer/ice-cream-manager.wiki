@@ -38,6 +38,8 @@ Code
 [Back to top](#index)
 ##LOAD ROUTE PRICE FILE (on demand) 
 
+File name is routePrice.txt
+
     HD SEQ#      YYYY-MM-DD 
     R{space}|Route Number|
     |Item Number|{space}|Price Adjustment|
@@ -68,6 +70,8 @@ Code
 [Back to top](#index)
 ##COSTS FILE (daily)
 
+File name is cost.txt
+
     HD SEQ#      YYYY-MM-DD 
     TR|Truck Number|{space}|Total Gas Cost|{space}|Hours worked|
     |item #|{space}|quanity lost|
@@ -96,6 +100,8 @@ Code
 
 [Back to top](#index)
 ##LOAD DRIVER TRUCK FILE (daily) 
+
+File name is driverTruck.txt
 
     HD SEQ#      YYYY-MM-DD 
     |Truck Number|{space}|Driver Number|
