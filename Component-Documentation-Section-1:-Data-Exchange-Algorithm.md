@@ -8,6 +8,11 @@
 ***
 ***
 
+##Actors within System: 
+ * Application Server: This is the "brains" of the application, here most work outside of storing data is handled. Such as CRUD operations, data extrapolation, and communication between the front end and back end. Uses the Java programming language
+ * Database Server: The main storage repository for the ICM application. Here is where all data tables are kept and where data is persisted. Uses the SQL database query language
+ * GUI: The graphical user interface will directly interact with the user (manager). Here is where all input begins and all output ends. Uses HTML markup language as well as related Bootstraps.
+
 
 #Part A: Data validation and storage
 
@@ -89,4 +94,19 @@ Involves: Application Server, Database Server
 ![](http://i.imgur.com/lHCv5pk.png)
 
 ###Daily Files Upload Flow Chart
-![](http://i.imgur.com/49KijPX.png)
+![](http://i.imgur.com/qrb2NWT.png)
+
+##Component 1.6 Actual day and Sales day Information Flow and Relationships
+
+###Sales Day Description:
+
+A sales day in the context of this application is a day in which company trucks are sent out on their matched routes and drivers to sell their loaded inventories along said routes. The metrics which this application's funcationality refers to are the ones gathered from data at the time of a sales day. 
+
+Thus an actual day (24 hours) would have two sections in the context of the ICM application, **Sales Day** and **Not Sales day**. Inside sales day can also then be split into three further parts: **Beginning Sales Day**, **During Sales day** and **End Sales Day**.
+
+The specific hours of a day that create the boundaries between Inside Sales Day and Outside Sales Day are not required knowledge to discuss the flow of a typical sales day. However for clarity is can be useful to think of **Not Sales day** to be "after hours" at the company (between 8:00pm and 6:00 am) and a **Sales Day** to be the working hours of the company. From there the further sectioning of the **Sales day** can be then thought of as:
+
+ * **Beginning Sales Day** : The company is open but the trucks have not yet been sent out
+ * **During Sales day** : The trucks are out on their respective routes
+ * **End Sales Day**: The trucks are returning with data and sales from the day
+
