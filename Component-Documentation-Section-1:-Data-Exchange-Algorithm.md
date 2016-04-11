@@ -134,6 +134,10 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
 
 7. The list of possible Trucks to be matched with a Route and a Driver. Defined and updated from the Truck file. In this form stored as a On-demand Entity.
 
+###Test Plan
+
+###ScreenShots
+
 ####1.6.2.2 Beginning Sales Day
 ![](http://i.imgur.com/YzzcrCf.png)
 
@@ -141,6 +145,11 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
     * Related Files: Truck-Driver file, Truck-Route file
 
 2. Now that the "possible" drivers, trucks and Routes have been matched they are transferred to become the instance version of themselves(see section 2) which will all relate then to the current date when they were matched together. Metrics of the that specific day will them be stored in those Instance type entity files
+
+###Test Plan
+
+###ScreenShots
+
 
 ####1.6.2.3 End Sales Day
 ![](http://i.imgur.com/mqBOWPv.png)
@@ -150,3 +159,8 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
 2. The files previously mentioned are them added to the database tables of their related Truck, Driver and Route Instance entity types for the that specific sales day date
 
 3. See #2 ^
+
+###Test Plan
+
+###ScreenShots
+
