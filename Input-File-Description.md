@@ -195,7 +195,7 @@ File name is dailySales.txt
 * TR truck header record (error if truck not assigned to a route)
 * truck number = 4 digit number (zero fill)
 * item number  = 4 digit number (zero fill) - add item to truck inventory if item is NOT in default inventory list
-* final quantity = 4 digit number(zero fill)
+* final quantity = 4 digit number(zero fill) - number left on the truck (not sold)
 * SR number of sale rows for that truck, report error if number of data records is incorrect
 * T trailer record, report error if number of data records is incorrect (count does NOT include TR and SR records)  
 
