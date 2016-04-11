@@ -33,6 +33,7 @@ Data Stored/Description: Stores Boolean value on whether it is active in its chi
 Interacts with: N/A
 
 Extends from: EntitySupport
+
 Extends to: City,Driver,IceCream,Route,Truck,Zone
 
 Corresponding ______:
@@ -45,9 +46,10 @@ Corresponding ______:
 ##Component 2.2 BeginDayInventory
 Data Stored/Description: Stores Inventory levels in Trucks at beginning of a salesday
 
-Interacts with: N/A
+Interacts with: TruckInstance
 
 Extends from: Inventory
+
 Extends to: None
 
 
@@ -116,15 +118,19 @@ Corresponding ***:
 
 ##Component 2.6 EndDayInventory
 Data Stored/Description:
+ * Auto generated unique ID numeral
+ * Used a further sectioning of the daily inventory values for each Truck instance, extremely similar to BeginDayInventory
 
-Interacts with:
+Interacts with: TruckInstance
 
-Extends from:
+Extends from: Inventory
+
+Extends to: None
 
 Corresponding ***:
-* Database Table:
-* Flat file class:
-* Repository interface:
+* Database Table: END_DAY_INVENTORY
+* Flat file class: None
+* Repository interface: EndDayInventoryRepository
 
 [Back to top](#index)
 
