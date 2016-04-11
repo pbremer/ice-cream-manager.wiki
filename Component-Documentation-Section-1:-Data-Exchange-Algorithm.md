@@ -98,7 +98,7 @@ Involves: Application Server, Database Server
 
 ##Component 1.6 Actual day and Sales day Information Flow and Relationships
 
-###Sales Day Description:
+### 1.6.1 Sales Day Description:
 
 A sales day in the context of this application is a day in which company trucks are sent out on their matched routes and drivers to sell their loaded inventories along said routes. The metrics which this application's funcationality refers to are the ones gathered from data at the time of a sales day. 
 
@@ -112,27 +112,37 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
 
 ****Please note that further descriptions and relationships from the classes and Tables of this application can be found in Section 2 of this wiki****
 
-###Typical Actual day/Sales day
-
-####Not Sales Day
+###1.6.2 Typical Actual day/Sales day
 ![](http://i.imgur.com/w4ZGjaE.png)
-
+***
+####1.6.2.1 Not Sales Day
+![](http://i.imgur.com/Q1KMSMi.png)
 1. 
+
 2. 
+
 3. 
+
 4. 
+
 5. 
+
 6. 
+
 7. 
 
-####Beginning Sales Day
+####1.6.2.2 Beginning Sales Day
 ![](http://i.imgur.com/YzzcrCf.png)
 
 1. 
+
 2. 
-####End Sales Day
+
+####1.6.2.3 End Sales Day
 ![](http://i.imgur.com/mqBOWPv.png)
 
 1. 
+
 2. 
+
 3. 
