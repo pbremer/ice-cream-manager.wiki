@@ -114,9 +114,12 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
 
 ###1.6.2 Typical Actual day/Sales day
 ![](http://i.imgur.com/w4ZGjaE.png)
+
 ***
+
 ####1.6.2.1 Not Sales Day
 ![](http://i.imgur.com/Q1KMSMi.png)
+
 1. 
 
 2. 
@@ -134,15 +137,16 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
 ####1.6.2.2 Beginning Sales Day
 ![](http://i.imgur.com/YzzcrCf.png)
 
-1. 
+1.  * Here the possible Trucks, Drivers and Routes are matched together for the current sales day. 
+    * Related Files: Truck-Driver file, Truck-Route file
 
-2. 
+2. Now that the "possible" drivers, trucks and Routes have been matched they are transferred to become the instance version of themselves(see section 2) which will all relate then to the current date when they were matched together. Metrics of the that specific day will them be stored in those Instance type entity files
 
 ####1.6.2.3 End Sales Day
 ![](http://i.imgur.com/mqBOWPv.png)
 
-1. 
+1.  * The groupings of Driver, truck and route instance entities now have finished their routes and sales for that day. They now will need to have the manager upload the files containing that information
+    * Related files:Costs file,ice cream Truck sales file
+2. The files previously mentioned are them added to the database tables of their related Truck, Driver and Route Instance entity types for the that specific sales day date
 
-2. 
-
-3. 
+3. See #2 ^
