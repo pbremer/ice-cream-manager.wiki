@@ -91,10 +91,10 @@ Involves: Application Server, Database Server
    * Includes: Driver-Truck file(begin), Costs file(end), Truck-Route file(begin), Ice cream Truck sales file(end), Inventory Update file(begin/end)
 
 ###On Demand Files Upload Flow Chart
-![](http://i.imgur.com/lHCv5pk.png)
+![](http://i.imgur.com/iIeavVt.png)
 
 ###Daily Files Upload Flow Chart
-![](http://i.imgur.com/qrb2NWT.png)
+![](http://i.imgur.com/FRLtQwb.png)
 
 [Back to top](#index)
 
