@@ -182,3 +182,65 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
 [Back to top](#index)
 
 ***
+
+##Component 1.7 GUI Description and Functionality
+
+###1.7.1 Dashboard Menu
+
+**Function:** This menu is the where the User will spend the most time in the application. Here they will view visualized metrics of the Trucks, Drivers and Routes during specified periods of time.
+
+![](http://i.imgur.com/7DHI11N.png)
+
+ 1. 
+
+ 2. 
+
+ 3. 
+
+ 4. 
+
+ 5. 
+
+###1.7.2 Inventory Alter Menu
+
+**Function:** This menu is where the User will alter the default inventory levels of the current possible trucks in the application. 
+
+![](http://i.imgur.com/Eun9Zas.png)
+
+ 1. 
+
+ 2. 
+
+ 3. 
+
+ 4. 
+
+ 5. 
+
+###1.7.3 File Upload Menu
+
+**Function:** This menu will be where the User will select the file for upload from their computer
+
+![](http://i.imgur.com/U6C4LsM.png)
+
+ 1. 
+
+ 2. 
+
+###1.7.4 Inventory 
+
+**Function:** This menu will list the overall levels of items in the Warehouse and the selected truck (during 'Not sales day')
+
+![](http://i.imgur.com/Or4agSR.png)
+
+ 1. 
+
+ 2. 
+
+ 3. 
+
+ 4. 
+
+ 5. 
+
+ 6. 
