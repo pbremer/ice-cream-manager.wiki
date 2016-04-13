@@ -189,58 +189,67 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
 
 **Function:** This menu is the where the User will spend the most time in the application. Here they will view visualized metrics of the Trucks, Drivers and Routes during specified periods of time.
 
+**Description:** This menu consists of dropdown menus which list all possible Trucks, Drivers and Routes to look at metrics of based a chosen time. As well an option to download the graphics currently being viewed for that time and entity.
+
 ![](http://i.imgur.com/7DHI11N.png)
 
- 1. 
+1. A drop down menu listing all possible Trucks, Drivers and Routes stored in the application. Selected Entity will have its metrics shown
 
- 2. 
+2. A drop down menu listing **Day,Week and Month** periods of time to relate to the chosen entity
 
- 3. 
+3. A calendar date picking menu to select the date to start the unit of time chosen.
 
- 4. 
+4. Single click button to begin export of currently viewed metric graphics
 
- 5. 
+5. Area where the selected graphics will be shown visually.
 
 ###1.7.2 Inventory Alter Menu
 
 **Function:** This menu is where the User will alter the default inventory levels of the current possible trucks in the application. 
 
+**Description:** The menu will consist of X number of columns equal to the number of possible Trucks in the application at that time. Within each Truck column will be a list of the items in its default inventory and the amount it should be filled to for each Sales day. **MAX NUMBER OF ROWS For EACH TRUCK IS 10**
+
 ![](http://i.imgur.com/Eun9Zas.png)
 
- 1. 
+1. Single press button which will update the entire list of possible trucks in the application to the amounts sent in this menu
 
- 2. 
+2. Header for each truck column distinguished by each Truck's unique ID from the Truck Upload file.
 
- 3. 
+3. Each item row will have a drop down menu of all possible item's IDs in the warehouse to choose from. The chosen item is the chosen item for that spot in that Truck's default inventory for each Sales Day. 
 
- 4. 
+4. Corresponding to its neighboring Item ID to the left, the Amount will be a text field storing the desired number of the corresponding item to be loaded into the Truck for each Sales day.
 
- 5. 
+5. Single click button which will update the default inventory of only the Truck whose column it is a part of.
+
 
 ###1.7.3 File Upload Menu
 
 **Function:** This menu will be where the User will select the file for upload from their computer
 
+**Description:** User will select a file from their computer to upload with one menu and execute the upload with the nearby upload button.
+
 ![](http://i.imgur.com/U6C4LsM.png)
 
- 1. 
+1. A menu which will prompt the user to select the file path on their current computer's Local hard drive from which to upload the file
 
- 2. 
+2. Single click button which executes the File Upload and verification process (Components 1.1,1.2,1.3,1.4)
 
 ###1.7.4 Inventory 
 
 **Function:** This menu will list the overall levels of items in the Warehouse and the selected truck (during 'Not sales day')
 
+**Description:** Displays two tables at a time. One is for the overall Warehouse inventory at the time of opening the application. The second is selected from the list of possible trucks stored in the application and their current inventory levels. **THIS CANNOT BE DONE DURING A SALES DAY**
+
 ![](http://i.imgur.com/Or4agSR.png)
 
- 1. 
+1. Table column displays each item's ID number (from Update Inventory input file)
 
- 2. 
+2. Table column displays the current quantity of each item (from Update Inventory input file)
 
- 3. 
+3. Table column displays the price for each item (from Update Inventory input file)
 
- 4. 
+4. Table column displays the related description of each item (from Update Inventory input file)
 
- 5. 
+5. Drop down menu to select which Truck inventory the User wishes to look at from the list of possible trucks stored in the application
 
- 6. 
+6. Corresponding table for the selected Truck from #5, same column descriptions as #1,2,3,4 for this component, however these are received from the Truck Instance class with the most current date
