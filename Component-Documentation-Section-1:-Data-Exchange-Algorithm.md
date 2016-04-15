@@ -191,15 +191,33 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
 
 ![](http://i.imgur.com/sgIUSMB.png)
 
-1. A drop down menu listing all possible Trucks, Drivers and Routes stored in the application. Selected Entity will have its metrics shown
+1. Drop down menu which give user option of what type of entity (Truck, Route or Driver) they want to see data for
 
-2. A drop down menu listing **Day,Week and Month** periods of time to relate to the chosen entity
+2. Drop down menu dependant on (1), given a list of available ID numbers in the application of the entity type selected in (1) 
 
-3. A calendar date picking menu to select the date to start the unit of time chosen.
+3. Calendar menu to select the start date for a range of dates
 
-4. Single click button to begin export of currently viewed metric graphics
+4. Calendar menu to select the end date for a range of dates
 
-5. Area where the selected graphics will be shown visually.
+5. One click button that will export the currently selected graphics which were selected based on fields (1),(2),(3) and (4)
+
+6. Displays graphics of data selected in fields (1),(2),(3) and (4)
+
+7. Displays a line graph showing the relationship between days and Money, three lines exist on it, (Profit, Costs and Sales; all in dollars) 
+
+8. Displays a bar graph of the relationship between each good type sold in the selected range of dates and the amount sold of each 
+
+9. One click button which displays related groupings of Routes, Trucks and Drivers to selected fields in the range of dates selected
+
+10. Data column on Truck,Route,Driver relationship table, contains the date for that specific grouping in the range of dates selected.
+
+11. Data column on Truck,Route,Driver relationship table, contains the truck ID for that specific grouping in the range of dates selected.
+
+12. Data column on Truck,Route,Driver relationship table, contains the driver ID for that specific grouping in the range of dates selected.
+
+13. Data column on Truck,Route,Driver relationship table, contains the Route ID for that specific grouping in the range of dates selected.
+
+14. Data column on Truck,Route,Driver relationship table, contains the City labels that make up the route in the same row for that specific grouping in the range of dates selected.
 
 ###1.7.2 Inventory Alter Menu
 
