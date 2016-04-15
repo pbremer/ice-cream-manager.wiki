@@ -187,11 +187,9 @@ The specific hours of a day that create the boundaries between Inside Sales Day 
 
 ###1.7.1 Dashboard Menu
 
-**Function:** This menu is the where the User will spend the most time in the application. Here they will view visualized metrics of the Trucks, Drivers and Routes during specified periods of time.
+**Function:** Take in user supplied Entity type and Entity ID of type specified. Takes in two date, one being the start limit and the other being the end limit for the range of dates between them. There will be two sets of these type of entry fields. One displaying the groupings of Truck, Route and Drivers for each day in the range of days requested and the other displaying the graphical relationships of Money and Time (Lines for Profit, Cost and Sales) and another graph showing the relationship of aggregate Amount sold for each item related to the selected entity for that range of dates selected
 
-**Description:** This menu consists of dropdown menus which list all possible Trucks, Drivers and Routes to look at metrics of based a chosen time. As well an option to download the graphics currently being viewed for that time and entity.
-
-![](http://i.imgur.com/7DHI11N.png)
+![](http://i.imgur.com/sgIUSMB.png)
 
 1. A drop down menu listing all possible Trucks, Drivers and Routes stored in the application. Selected Entity will have its metrics shown
 
