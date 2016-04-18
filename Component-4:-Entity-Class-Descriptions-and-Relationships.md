@@ -1,15 +1,14 @@
 ###Index
 * [Section 2: Entity Classes](#Section-2:-Entity-Classes)
-    * [Component 2.1 City](Component-2.1-City)
-    * [Component 2.2 Route/Route Instance](#Component-2.2-Route/Route-Instance)
-    * [Component 2.3 Truck/Truck Instance](#Component-2.3-Truck/Truck-Instance)
-    * [Component 2.4 Zone](#Component-2.4-Zone)
-    * [Component 2.5 Entity Support](#Component-2.5-Entity-Support)
-    * [Component 2.6 IceCream/IceCream Instance](#Component-2.6-IceCream/IceCream-Instance)
-    * [Component 2.7 InputFileMetaData](#Component-2.7-InputFileMetaData)
-    * [Component 2.8 Driver/Driver Instance](#Component-2.8-Driver/Driver-Instance)
-    * [Component 2.9 Inventory](#Component-2.9-Inventory)
-    * [Component 2.10 InventoryLoss](#Component-2.10-InventoryLoss)
+    * [](#)
+    * [](#)
+    * [](#)
+    * [](#)
+    * [](#)
+    * [](#)
+    * [](#)
+    * [](#)
+    * [](#)
 
 ***
 
