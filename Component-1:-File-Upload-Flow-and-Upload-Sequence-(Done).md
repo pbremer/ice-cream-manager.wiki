@@ -1,9 +1,19 @@
-###Index
-* [](#)
-    * [](#)
-    * [](#)
-    * [](#)
-    * [](#)
+###Warning
+
+For testing purposes this application has an altered file upload sequence:
+
+ 1. dailyInventory
+ 2. cityUpload
+ 3. routeUpload
+ 4. truckUpload
+ 5. driverUpload
+ 6. truckRoute
+ 7. driverTruck
+ 8. loadTruck
+<During Sales day period>
+ 9. dailySale
+ 10. costs
+
 
 ***
 ***
