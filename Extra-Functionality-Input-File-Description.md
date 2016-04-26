@@ -15,6 +15,8 @@ I made these using the assumption that we are not going to be able to add to the
 
 File name is driverUpload.txt
 
+Set SEQ# to 0001 prior to final turn in 
+
  Update current driver file with entries with corresponding action code. History versions of repository.
 
     HD SEQ#      YYYY-MM-DD 
@@ -37,6 +39,9 @@ Code
 
 [Back to top](#index)
 ##LOAD ROUTE PRICE FILE (on demand) 
+
+
+Set SEQ# to 0001 prior to final turn in 
 
 File name is routePrice.txt
 
@@ -70,6 +75,8 @@ Code
 [Back to top](#index)
 ##COSTS FILE (daily)
 
+Set SEQ# to 0001 prior to final turn in 
+
 File name is cost.txt
 
     HD SEQ#      YYYY-MM-DD 
@@ -100,6 +107,8 @@ Code
 
 [Back to top](#index)
 ##LOAD DRIVER TRUCK FILE (daily) 
+
+Set SEQ# to 0001 prior to final turn in 
 
 File name is driverTruck.txt
 
