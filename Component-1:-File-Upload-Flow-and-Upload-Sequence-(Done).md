@@ -1,6 +1,6 @@
 ###Warning
 
-For testing purposes this application has an altered file upload sequence:
+For testing purposes this application has an altered file upload sequence(due to lack of finishing):
 
  1. dailyInventory
  2. cityUpload
