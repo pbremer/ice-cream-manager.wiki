@@ -10,7 +10,6 @@ Ensure profile `local` is active
 * _Servers_
    * DEV - [http://intense-coast-8680.herokuapp.com/](http://intense-coast-8680.herokuapp.com/)
    * QA - [https://afternoon-savannah-52877.herokuapp.com/](https://afternoon-savannah-52877.herokuapp.com/)
-   * _Prod_ - **Coming Soon** 
-# **Doubt it**
+   * _Prod_ - **Coming Soon** # **Doubt it**
 * [Software Development Tasks Tracker](https://overv.io/dashboard/)
 * [[Input File Description|input-file-description]] **NEW**
